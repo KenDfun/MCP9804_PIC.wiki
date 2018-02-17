@@ -1,0 +1,1 @@
+![teraterm_capture](https://user-images.githubusercontent.com/2620156/36341141-ff87ede2-142c-11e8-8fad-a0e0a707fca0.gif)
